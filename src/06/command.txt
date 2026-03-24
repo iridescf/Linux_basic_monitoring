@@ -1,0 +1,1 @@
+goaccess ../04/*.log  -p ../06/my.conf 
